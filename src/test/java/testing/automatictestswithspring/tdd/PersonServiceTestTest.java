@@ -95,6 +95,4 @@ class PersonServiceTestTest {
         );
         assertEquals(expected, message.getMessage(), ()-> "The message is diferent");
     }
-
-
 }
