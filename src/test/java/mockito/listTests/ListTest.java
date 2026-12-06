@@ -1,4 +1,4 @@
-package mockito;
+package mockito.listTests;
 
 import org.junit.jupiter.api.*;
 
@@ -13,7 +13,7 @@ public class ListTest {
 
     @Test
     @DisplayName("")
-    void testMocckingList_When_SizeIsCalled_ShouldReturn10() {
+    void testMockingList_When_SizeIsCalled_ShouldReturn10() {
 
         List<?> list = mock(List.class);
         when(list.size()).thenReturn(10);
@@ -23,7 +23,7 @@ public class ListTest {
 
     @Test
     @DisplayName("")
-    void testMocckingList_When_SizeIsCalled_ShouldReturnMultipleValues() {
+    void testMockingList_When_SizeIsCalled_ShouldReturnMultipleValues() {
 
         List<?> list = mock(List.class);
         when(list.size()).thenReturn(10).thenReturn(20).thenReturn(50);
@@ -33,7 +33,7 @@ public class ListTest {
     }
     @Test
     @DisplayName("")
-    void testMocckingList_When_GetIsCalled_ShouldReturnErudio() {
+    void testMockingList_When_GetIsCalled_ShouldReturnErudio() {
 
         var list = mock(List.class);
         when(list.get(0)).thenReturn("Erudio");
@@ -43,7 +43,7 @@ public class ListTest {
     }
     @Test
     @DisplayName("")
-    void testMocckingList_When_GetIsCalledWithArgumentMatcher_ShouldReturnErudio() {
+    void testMockingList_When_GetIsCalledWithArgumentMatcher_ShouldReturnErudio() {
 
         var list = mock(List.class);
         when(list.get(anyInt())).thenReturn("Erudio");
