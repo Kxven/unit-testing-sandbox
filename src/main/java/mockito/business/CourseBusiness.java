@@ -18,7 +18,6 @@ public class CourseBusiness {
     public List<String> retriveCoursesRelatedToSpring(String student){
 
         var filteredCourses = new ArrayList<String>();
-        if("Foo bar".equals(student)) return filteredCourses;
         var allCourses = service.retrieveCourses(student);
 
         for(String course : allCourses){
